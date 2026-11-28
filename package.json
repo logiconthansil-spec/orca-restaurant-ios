@@ -1,0 +1,17 @@
+{
+  "name": "orca-restaurant-ios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ORCA Restaurant POS iOS wrapper project",
+  "scripts": {
+    "build": "echo \"No web build required\"",
+    "cap:sync": "cap sync",
+    "cap:open:ios": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.0"
+  }
+}
